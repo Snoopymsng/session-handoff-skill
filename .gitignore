@@ -1,0 +1,19 @@
+# Private seller files — never publish
+SELLER_NOTES.md
+
+# Install-ready ZIPs — sold via Gumroad, not included in public repo
+dist/
+*.zip
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Temp and log files
+*.tmp
+*.log
+
+# Local test artefacts — not for repo
+_zip-test/
+_install-test/
+_clean-build/

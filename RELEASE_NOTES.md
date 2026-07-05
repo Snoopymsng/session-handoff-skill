@@ -2,6 +2,17 @@
 
 ---
 
+## v2.1.0 — 2026-07-05
+
+Claude Code skills upgraded to the v2 Session Handoff Pack system: 12 fixed
+sections with a mandatory restart prompt, 9 handoff modes, a new Compact Resume
+State block for cheap resuming, handoff versioning (`handoff_version: 2`),
+corrupt-handoff rescue, write-fail fallbacks, an anti-dump resume rule, and an
+active secret scan before every save. See CHANGELOG.md for the full list.
+The Claude Desktop/Chat version is unchanged (v1.0.0).
+
+---
+
 ## v1.0.0 — 2026-07-01
 
 Initial public release of the Session Handoff Skill.

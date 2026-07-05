@@ -1,8 +1,14 @@
-# Session Handoff Skill
+# Session Handoff Skill (v2.1.0)
 
 ## What it does
 
-This skill creates a clean handoff summary before you clear a long Claude chat.
+This skill creates a complete Session Handoff Pack (12 sections: project, goal,
+status, done, still needed, exact links/slugs/paths, preferences, do-not-break,
+risks, verification, next best action, copy-paste restart prompt) before you
+clear a long Claude chat. Handoff modes: full (default), short, Claude prompt,
+ChatGPT, developer, website, design, legal/document, memory — just ask, e.g.
+"short handoff" or "website handoff". Caveman-ultra / low-credit behaviour is
+built into both `/sessionhandoff` and `/resumehandoff`.
 
 It helps users:
 
@@ -60,9 +66,9 @@ After clearing, type:
 
 `/resumehandoff`
 
-Claude will find the latest handoff, summarise the project in 5 bullet points,
-and continue from the next step — no re-explaining, no restarting from
-scratch.
+Claude will find the latest handoff, load its Compact Resume State, give a
+short brief (project, goal, next action, urgent warnings), and continue from
+the next step — it never re-dumps the full handoff, so resuming stays cheap.
 
 ## Multiple Handoffs
 

@@ -4,6 +4,37 @@ All notable changes to the Session Handoff Skill are documented here.
 
 ---
 
+## v2.1.0 — 2026-07-05 (Claude Code skills)
+
+Major upgrade of the Claude Code skill pair (`sessionhandoff` + `resumehandoff`).
+The Claude Desktop/Chat version remains at v1.0.0.
+
+### v2 core (new since v1.0.0)
+- Full rewrite into a 12-section **Session Handoff Pack**, always ending in a
+  mandatory Copy-Paste Restart Prompt
+- 9 handoff modes: Full, Short, Claude prompt, ChatGPT, Developer, Website,
+  Design, Legal/document, Memory
+- Silent self-check before any pack is shown; hard no-guessing /
+  no-project-blending quality rules
+- Caveman-ultra credit rules in both skills (build from existing context only;
+  resume reads the pack plus at most 3–5 linked notes)
+
+### v2.1 hardening
+- **Compact Resume State** block at the top of every full handoff —
+  `/resumehandoff` briefs itself from it without re-reading the whole pack
+- `handoff_version: 2` marker + YAML safety rules (quoted values, no multiline
+  frontmatter)
+- Strict anti-dump resume rule: resume gives a max-5-line brief and never
+  reprints the full pack
+- Corrupt/empty-handoff rescue: unusable latest handoff → try next-newest →
+  ask the user, never guess
+- Vault/local write-fail fallback chain — the pack is never lost silently
+- Safe filename slugify rules; hard section-length cap; vagueness quality gate
+- Active secret scan before any save/print — key/token/password-shaped strings
+  and customer/payment data replaced with `[REDACTED]`
+
+---
+
 ## v1.0.0 — 2026-07-01
 
 Initial release.

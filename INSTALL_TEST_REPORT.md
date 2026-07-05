@@ -227,7 +227,7 @@ folder-format is required.** The root-format ZIP
 ## Manual Claude Desktop Install Test
 
 **Tested:** 2026-07-01
-**Tester:** Peter (manual test — Claude Code cannot screenshot Claude Desktop itself)
+**Tester:** the maintainer (manual test — Claude Code cannot screenshot Claude Desktop itself)
 
 ### ZIP tested
 `session-handoff-claude-chat.zip` (root-format, SKILL.md at root)
@@ -263,4 +263,4 @@ install simulation confirmed, clean frontmatter, forward-slash paths.
 ---
 
 *Report generated: 2026-07-01 by automated install-proofing pass.*
-*Manual Claude Desktop test completed: 2026-07-01 by Peter.*
+*Manual Claude Desktop test completed: 2026-07-01 by the maintainer.*
